@@ -219,6 +219,10 @@ ul {
     padding: 10px 67px;
 }
 
+html[dir="ltr"] .btn--outline {
+    padding: 10px 55px;
+}
+
 .btn--outline:hover {
     background: var(--color-primary-dark);
     color: var(--text-white);
@@ -488,7 +492,7 @@ ul {
 /* LTR Fixes for Dropdown */
 [dir="ltr"] .navbar__dropdown {
     right: auto;
-    left: 0;
+    left: -75px;
 }
 
 [dir="ltr"] .navbar__dropdown::before {
@@ -689,6 +693,10 @@ html[dir="ltr"] .hero__content {
 
 .breadcrumb a:hover {
     color: var(--color-primary);
+}
+
+.breadcrumb .fa-chevron-left:before {
+    content: "\f054";
 }
 
 .page-header__content {
@@ -1414,6 +1422,25 @@ html[dir="ltr"] .value-card__list {
 }
 
 /* ============================================
+   PRIVACY POLICY SECTION
+============================================= */
+.privacy-policy {
+    padding: var(--space-xl) 0 var(--space-4xl);
+    background: var(--bg-white);
+}
+
+.policy-text {
+    margin-top: var(--space-xl);
+}
+
+.policy-subtitle {
+    font-size: 24px;
+    font-weight: 600;
+    color: var(--color-primary-dark);
+    margin: var(--space-lg) 0 var(--space-sm);
+}
+
+/* ============================================
    ABOUT SECTION
 ============================================= */
 .about {
@@ -1774,6 +1801,10 @@ html[dir="ltr"] .feature-block {
     gap: var(--space-md);
 }
 
+html[dir="ltr"] .testimonials__controls {
+    flex-direction: row-reverse;
+}
+
 .testimonials__btn {
     width: 44px;
     height: 44px;
@@ -1960,12 +1991,22 @@ html[dir="ltr"] .search-btn {
     left: 0;
     width: 93px;
     background: #F9F9F9;
-    border-radius: var(--border-radius-lg);
+    border-radius: var(--border-radius);
     box-shadow: var(--shadow-lg);
     padding: 0;
     z-index: 100;
     display: none;
     flex-direction: column;
+}
+
+.sort-dropdown-menu button:first-child {
+    border-top-left-radius: var(--border-radius);
+    border-top-right-radius: var(--border-radius);
+}
+
+.sort-dropdown-menu button:last-child {
+    border-bottom-left-radius: var(--border-radius);
+    border-bottom-right-radius: var(--border-radius);
 }
 
 html[dir="ltr"] .sort-dropdown-menu {
@@ -1978,7 +2019,7 @@ html[dir="ltr"] .sort-dropdown-menu {
 }
 
 .sort-option {
-    padding: 10px 16px;
+    padding: 10px 14px;
     background: none;
     border: none;
     text-align: right;
@@ -1986,7 +2027,7 @@ html[dir="ltr"] .sort-dropdown-menu {
     font-size: var(--font-size-base);
     color: var(--text-gray);
     cursor: pointer;
-    border-radius: var(--border-radius);
+    /* border-radius: var(--border-radius); */
     transition: var(--transition);
 }
 
@@ -2120,6 +2161,10 @@ html[dir="rtl"] .content-card__play-icon i {
     margin-bottom: 40px;
 }
 
+html[dir="ltr"] .pagination {
+    flex-direction: row-reverse;
+}
+
 .pagination__btn,
 .pagination__number {
     width: 44px;
@@ -2183,6 +2228,15 @@ html[dir="rtl"] .content-card__play-icon i {
 
     .content-grid {
         grid-template-columns: 1fr;
+    }
+
+    .sort-dropdown-menu {
+        right: 70px;
+    }
+
+    html[dir="ltr"] .sort-dropdown-menu {
+        right: auto;
+        left: 70px;
     }
 }
 
@@ -2586,10 +2640,12 @@ html[dir="ltr"] .newsletter__input {
 @media (max-width: 992px) {
     .navbar__menu {
         position: fixed;
-        top: var(--header-height);
+        /* top: var(--header-height); */
+        top: 0;
         right: -100%;
         width: 280px;
-        height: calc(100vh - var(--header-height));
+        /* height: calc(100vh - var(--header-height)); */
+        height: 100%;
         background: var(--bg-white);
         flex-direction: column;
         padding: var(--space-2xl) var(--space-xl);
@@ -3526,9 +3582,9 @@ html[dir="ltr"] .order-details__rating {
     gap: var(--space-2xl);
 }
 
-[dir="ltr"] .advices-layout {
+/* [dir="ltr"] .advices-layout {
     grid-template-columns: 1fr 300px;
-}
+} */
 
 /* Sidebar */
 .advices-sidebar {
@@ -3791,6 +3847,10 @@ html[dir="ltr"] .order-details__rating {
     font-weight: 400;
     color: var(--text-gray-light);
     margin-bottom: var(--space-xs);
+}
+
+html[dir="ltr"] .auth-form label {
+    text-align: left;
 }
 
 .auth-form .input-wrapper {

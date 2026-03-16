@@ -723,7 +723,18 @@ const enTranslations = {
     '#newPassword': { attr: 'placeholder', val: 'Enter new password' },
     '#resetPasswordPage label[for="confirmPassword"]': 'Confirm New Password',
     '#confirmPassword': { attr: 'placeholder', val: 'Enter confirm new password' },
-    '#resetPasswordPage .auth-btn': 'Save'
+    '#resetPasswordPage .auth-btn': 'Save',
+
+    /* Privacy Policy Page Translations */
+    '.privacy-policy .section-label': 'Protecting Your Data',
+    '.privacy-policy .section-title': 'Privacy Policy & Information Security',
+    '.policy-text p:nth-of-type(1)': 'At "Bridge of Hope", we are committed to protecting your privacy and ensuring the security of your personal data. This policy explains how we collect, use, and protect the information you provide to us.',
+    '.policy-subtitle:nth-of-type(1)': '1. Data Collection',
+    '.policy-text p:nth-of-type(2)': 'We collect the information you provide to us directly when registering on the platform or requesting a consultation, including name, email, and details of your child\'s condition.',
+    '.policy-subtitle:nth-of-type(2)': '2. Information Usage',
+    '.policy-text p:nth-of-type(3)': 'The information is used to improve our services, customize individual treatment plans, and communicate with you regarding updates and new services.',
+    '.policy-subtitle:nth-of-type(3)': '3. Data Protection',
+    '.policy-text p:nth-of-type(4)': 'We apply advanced security measures to ensure that your data is not lost or accessed without authorization.'
 };
 
 const arTranslations = {};
